@@ -18,17 +18,6 @@ learn the distribution of normal transactions. Transactions with high
 reconstruction error are flagged as anomalies and classified as
 potential fraud.
 
-------------------------------------------------------------------------
-
-# Features
-
--   Unsupervised fraud detection using Deep Autoencoders
--   Trained only on legitimate transactions
--   Automatic anomaly detection using reconstruction error
--   Threshold optimization for fraud classification
--   Modular PyTorch training and evaluation pipeline
--   Separate inference pipeline for predicting new transactions
--   Performance evaluation using multiple classification metrics
 
 ------------------------------------------------------------------------
 
@@ -161,40 +150,3 @@ anomalous transactions despite the severe class imbalance.
 
 ------------------------------------------------------------------------
 
-# Technologies Used
-
--   Python
--   PyTorch
--   NumPy
--   Pandas
--   Scikit-learn
--   Matplotlib
--   Jupyter Notebook
-
-------------------------------------------------------------------------
-
-# Future Improvements
-
--   Experiment with Variational Autoencoders (VAE)
--   Hyperparameter optimization
--   Deploy as a Flask/FastAPI web service
--   Real-time fraud detection using streaming data
--   Compare against Isolation Forest and One-Class SVM
--   Add model explainability using SHAP or reconstruction error analysis
-
-------------------------------------------------------------------------
-
-# Key Learnings
-
--   Unsupervised anomaly detection with Autoencoders
--   Handling highly imbalanced datasets
--   PyTorch model development and training
--   Threshold selection using reconstruction error
--   Evaluation using ROC-AUC, Precision, Recall, and F1-score
--   Building modular deep learning pipelines for training and inference
-
-------------------------------------------------------------------------
-
-# License
-
-This project is intended for educational and research purposes.
